@@ -22,7 +22,7 @@
     <parent>
         <groupId>com.github.veithen</groupId>
         <artifactId>parent</artifactId>
-        <version>58</version>
+        <version>59-SNAPSHOT</version>
     </parent>
 
     <groupId>com.github.veithen.cosmos</groupId>
@@ -59,6 +59,7 @@
     <properties>
         <github.repository>cosmos</github.repository>
         <javaVersion>11</javaVersion>
+        <buildJavaVersion>25</buildJavaVersion>
         <project.build.outputTimestamp>2024-03-17T18:31:54Z</project.build.outputTimestamp>
         <slf4j.version>2.0.20</slf4j.version>
         <org.osgi.service.component.version>1.5.1</org.osgi.service.component.version>
